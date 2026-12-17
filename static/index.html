@@ -1,0 +1,5 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>🧾 Invoice Guard</title><link rel="stylesheet" href="style.css"><header><h1>🧾 Invoice Guard</h1></header><main><p id="msg"></p>
+<div class="card">Orders CSV <input id="orders" type="file" accept=".csv">Invoices CSV <input id="invoices" type="file" accept=".csv">
+<button onclick="upload()">Check</button><button onclick="load()">Demo data</button></div>
+<div class="stats" id="stats"></div><div class="card"><h3>Flagged invoices by vendor</h3><div id="chart"></div></div>
+<div class="card"><h3>Review list</h3><button onclick="download()">Download CSV</button><button onclick="explain()">AI summary</button><p id="ai"></p><div id="results"></div></div></main><script src="common.js"></script><script src="app.js"></script>
